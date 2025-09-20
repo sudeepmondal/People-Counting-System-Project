@@ -1,0 +1,2 @@
+People Entered: 7
+People Exited: 5
